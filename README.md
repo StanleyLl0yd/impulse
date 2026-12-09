@@ -18,6 +18,8 @@
 
 A minimalist one-touch chain-reaction puzzle for Android.
 
+[Official product page](https://stanleyll0yd.github.io/en/apps/impulse/)
+
 </div>
 
 Particles drift across a near-black field. You get one tap. That tap creates an expanding impulse; every particle it reaches can become another wave, and every new wave can continue the reaction. The entire attempt is decided by that single moment.
